@@ -465,6 +465,10 @@ python3.9:
   ubuntu: [python3.9]
 python3.9-venv:
   ubuntu: [python3.9-venv]
+# Packaged in anybotics/third_party_packaging (qp_oases), from github.com/ANYbotics/qpOASES.
+qp_oases:
+  ubuntu:
+    noble: [qp-oases]
 qttools5-dev:
   ubuntu: [qttools5-dev]
 ros_rtsp:
