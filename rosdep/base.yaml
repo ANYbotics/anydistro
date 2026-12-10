@@ -1,8 +1,5 @@
 ads_root_certificate:
   ubuntu: [ads-root-certificate]
-# The anymal_test_inspection_tour_sim system tests depends on the ANYmal dragon configuration.
-# As it is not part of the mono-repo the database does not know about it.
-# For now we add it here such that the CI finds the package.
 any_librealsense2:
   ubuntu:
     noble: [ros-jazzy-any-librealsense2]
@@ -17,9 +14,6 @@ anymal_cli:
   ubuntu:
     focal: [anymal-cli]
     noble: [anymal-cli]
-anymal_config_dragon:
-  ubuntu:
-    focal: [ros-noetic-anymal-config-dragon]
 anymal_config_interface:
   ubuntu: [anymal-config-interface]
 anymal_gui_resources:
