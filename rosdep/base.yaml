@@ -20,6 +20,10 @@ anymal_gui_resources:
   ubuntu:
     focal: [ros-noetic-anymal-gui-resources]
     noble: [anymal-gui-resources]
+# The MuJoCo engine plugin of gz-physics for Harmonic, from anybotics/gz-harmonic-packages like the gz_*_vendor keys below.
+anymal_gz_physics_mujoco_plugin:
+  ubuntu:
+    noble: [ros-jazzy-anymal-gz-physics-mujoco-plugin=0.1.0+anybotics19]
 anymal_maintainer_tools:
   ubuntu: [anymal-maintainer-tools]
 anymal_pc:
@@ -121,6 +125,20 @@ grpc-web-proxy:
   ubuntu: [grpc-web-proxy]
 grub-efi:
   ubuntu: [grub-efi]
+# Patched Gazebo Harmonic (ROS vendor package names, +anybotics versions) from anybotics/gz-harmonic-packages, in the
+# ANYbotics apt repository.
+gz_rendering_vendor:
+  ubuntu:
+    noble: [ros-jazzy-gz-rendering-vendor=8.3.0+anybotics19]
+gz_sensors_vendor:
+  ubuntu:
+    noble: [ros-jazzy-gz-sensors-vendor=8.3.0+anybotics19]
+gz_sim_vendor:
+  ubuntu:
+    noble: [ros-jazzy-gz-sim-vendor=8.15.0+anybotics19]
+gz_transport_vendor:
+  ubuntu:
+    noble: [ros-jazzy-gz-transport-vendor=13.6.0+anybotics19]
 hdparm:
   ubuntu: [hdparm]
 # Packaged in anybotics/third_party_packaging (iceoryx2-cxx).
